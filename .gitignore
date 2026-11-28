@@ -1,0 +1,13 @@
+# Entorno virtual
+.venv/
+
+# Compilación de PyInstaller 
+dist/
+build/
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+
+# Configuración local del editor
+.vscode/
